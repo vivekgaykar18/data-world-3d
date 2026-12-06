@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.env
+*.html
+!assets/template.html
